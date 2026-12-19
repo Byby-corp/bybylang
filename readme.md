@@ -9,7 +9,7 @@ supports general control flow and hardware-simulation commands.
 ## Install with Nimble
 
 ```sh
-nimble install https://github.com/bobbyshop-vui/bybylang
+nimble install https://github.com/byby-corp/bybylang
 ```
 
 Nimble installs the `bybylang` compiler and the sources it needs to build
