@@ -22,6 +22,23 @@ bybylang --help
 bybylang hello.bybylang --aot=hello
 ```
 
+## Prebuilt compiler
+
+[GitHub Releases](https://github.com/byby-corp/bybylang/releases/latest) provides
+Linux x86-64, macOS Intel and macOS Apple Silicon archives, Nimble sources and
+`SHA256SUMS`. Extract the entire native archive and add its directory to `PATH`.
+Keep the runtime sources next to `bybylang`. Compiling programs requires Nim 2
+and a C toolchain. The Linux container includes both.
+
+```sh
+docker run --rm -v "$PWD:/work" ghcr.io/byby-corp/bybylang:3.33.0 hello.bybylang --aot=hello
+```
+
+CI tests executables, shared libraries and relocatable objects on each platform.
+To publish a new version, update `version` in `bybylang.nimble` and the numeric
+`run-name` in `.github/workflows/release.yml` together. A successful build on
+`main` publishes each version once to Releases and GitHub Packages.
+
 ## Build & run
 
 ```bash

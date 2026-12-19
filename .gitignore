@@ -6,3 +6,4 @@ bybylang
 demo/demo_gpu_out
 demo/demo_gpu_out.nim
 *.nimq
+/dist/
